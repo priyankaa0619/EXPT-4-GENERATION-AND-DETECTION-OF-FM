@@ -50,9 +50,13 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/47bd0f75-9f3e-4157-a341-8aa7129325fa" />
 
 # CALCULATION 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/9803a869-9fff-4ca5-83f4-25d13e955dd2" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/4c57c6a9-0a80-458c-ac83-95f149dccaa9" />
 
 # MODEL GRAPH 
 
 # RESULT
+Generation and detection of Frequency Modulation (FM) using SCILAB. Demonstrates FM signal generation by varying the carrier frequency according to the message signal and recovering the original message signal using frequency demodulation. Includes simulation and waveform analysis is verified
